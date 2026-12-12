@@ -40,7 +40,7 @@ Powered by 深圳市村信数智科技有限公司
 
 ## 开源声明
 
-基于 [career-ops](https://github.com/santifer/career-ops) 构建，MIT License。
+基于 [career-ops](https://github.com/ibigle/zhice-ai) 构建，MIT License。
 详见 [NOTICE.txt](NOTICE.txt)。
 
 ## 许可
