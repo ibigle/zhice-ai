@@ -279,3 +279,7 @@ Modern companies in `portals.yml` with India presence (these produced most of th
 
 ---
 _Companies without a live careers link (defunct/untraceable) are listed in [bangalore-it-companies.md](bangalore-it-companies.md) Tier 3._
+
+china:
+     liepin
+     51job
