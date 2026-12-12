@@ -2,7 +2,7 @@
 
 ## Overview
 
-zhice-ai is maintained by [@santifer](https://github.com/ibigle) under a **BDFL (Benevolent Dictator for Life)** model with a clear path for community members to earn trust and take on responsibilities.
+zhice-ai is maintained by [@ibigle](https://github.com/ibigle) under a **BDFL (Benevolent Dictator for Life)** model with a clear path for community members to earn trust and take on responsibilities.
 
 The goal is to build a self-sustaining community where the project thrives even when the maintainer is offline.
 
